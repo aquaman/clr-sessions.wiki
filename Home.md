@@ -2,17 +2,17 @@ Welcome to the clr-sessions wiki!
 
 ### What is CLR-Sessions?
 
-CLR-Sessions stands for "Command-Line Ruby Sessions". It is a set of Ruby scripts and text files that work together to help you manage your System Testing effort. If you manage software testing - agile, exploratory, traditional, scripted or unscripted - if you are a Tester, Test Lead or Test Manager, this may be of interest to you.
+CLR-Sessions stands for "Command-Line Ruby Sessions". It is a set of Ruby scripts and text files that make up a Session-Based Testing framework to help you manage your Testing effort. If you manage software testing - agile, exploratory, traditional, scripted or unscripted - if you are a Developer, Tester, Test Lead or Test Manager, this may be of interest to you.
 
-This is a dinosaur. This is a tool. This is a pain-in-the-bottom. This solves problems and helps you answer questions that you think you know but you probably really don't. Used well, it can help facilitate making better testers.
+This is a dinosaur. This is a tool. This is a pain-in-the-bottom. This solves problems and helps you answer questions that you think you may already know but you probably really don't. Used well, it can help facilitate making better testers. At the very least it may help you keep track of what you did, what you tried, and what you learned while testing.
 
-This is a transition aid. It helps you transition from one way of thinking and working to another. To that end, I find this tool works okay. It is also meant to be a temporary solution and I look forward to the day when it will be completely replaced by competing tools that really help you get stuff done. Unfortunately, we aren't there yet, so this tool is one that I find helpful to me in managing daily Software Testing efforts.
+This is a transition aid. It helps you transition from one way of thinking and working to another. To that end, I find this tool works pretty well. It is also meant to be a temporary solution and I look forward to the day when it will be completely replaced by competing tools that really help you get stuff done. Unfortunately, we aren't there yet, so this tool is one that I find helpful to me in managing daily Software Testing efforts.
 
-It works with Ruby 1.8.6 - 1.9.2, and I have used it on Windows and OS X. I expect it to work in Unix too as long as you have a working Ruby compiler.  I included some Windows batch files as examples, as well as some sample bash scripts written in OS X.  Please use the batch & shell scripts as templates to customise for your project needs and operating system environment.
+It works with Ruby 1.8.6 - 1.9.2, and I have used it on Windows and OS X. I expect it to work in Unix too as long as you have a working Ruby compiler.  I included some Windows batch files and OS X bash scripts to call the main Ruby scripts and perform common tasks.  Please use the batch & shell scripts as examples that you may customise for your project needs.
 
 This is a command-line driven tool. If you are not comfortable working at a command line, this may not be for you. On the other hand, this might be a good time to learn how things work beneath the icons on your desktop if you haven’t looked before. In Windows, I usually put icon shortcuts to the batch scripts on my desktop for convenience once I have them worked out. I leave that as a last step for anyone using these tools on a regular basis.
 
-Finally, given the small size of these scripts and framework, it is easy to take with you on a USB flash drive wherever you go. This framework is about as basic as it gets when it comes to managing your testing notes. Once you understand and are comfortable with the general workflow, the simplicity and convenience are major pluses.
+Finally, given the small size of these scripts and framework, it is easy to take with you on a USB flash drive wherever you go. This framework is about as basic as it gets when it comes to managing your testing notes. Once you understand and are comfortable with the general Session-Based Testing approach and workflow, the simplicity and convenience of this tool are major bonuses.
 
 ### Background
 
