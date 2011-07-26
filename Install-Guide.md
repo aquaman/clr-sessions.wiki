@@ -95,15 +95,15 @@ You need to do three things:
 
 **CHECK IT:**
 
-Check the setup works with the examples in the `Submitted/doc` folder:
+Check the setup works with the examples in the `Sessions/doc` folder:
 
 i) Navigate to: `Sessions/doc/examples/DecideRight`
 
-ii) run the `scan-approved-examples-then-run-report` shell script
+ii) run the `scan-approved-example-then-run-report` shell script
 
 * if the tools work correctly, you should see 2 things:
    * a `scan.log` file opens in a window with the message "Your papers are in order!"
-   * a web browser opens up and shows you the Summary (`status.htm`) page
+   * a web browser opens up and shows you the Summary page (`reports/status.htm`)
 
 * if you don't see these 2 things, or you receive error messages, correct the error(s) before proceeding.
 
@@ -117,7 +117,7 @@ At the end of Step 2, the shell scripts in the `Sessions` folder should work wit
 The SCAN tool performs two basic functions:
 
     (a) scans each session sheet for errors - i.e. it performs data integrity/error checking
-    (b) collects and generates metrics based on the sheets scanned
+    (b) collects data and generates metrics based on the sheets scanned
 
 Understanding these two purposes will help you to understand how to customise the framework for your project needs.
 
@@ -189,13 +189,13 @@ To update the session sheet template used, do the following:
 
 You can do one of two things to check that session sheets will be created with the desired sections:
 
-i) Navigate to the `submitted` folder and execute `create_new_session.rb`
+i) Navigate to the `Sessions/submitted` folder and execute `create_new_session.rb`
 
-`=>` a new session sheet should appear in the `submitted` folder. Open it with your favourite editor and read through it to check that all the desired sections are present.
+`=>` a new session sheet should appear in the `Sessions/submitted` folder and automatically open with your favourite editor. Read through it to check that all the desired sections are present.
 
 ii) Execute the `todo-maker` shell script in the main `Sessions` folder
 
-`=>` New session sheets should appear in the `todo` folder. Open one with your favourite editor and read through it to check that all the desired sections are present.
+`=>` New session sheets should appear in the `Sessions/todo` folder. Open one with your favourite editor and read through it to check that all the desired sections are present.
 
 ***
 
@@ -237,7 +237,7 @@ This framework is not meant to help you manage *every* individual Product Featur
 
 **CHECK IT:**
 
-* In the 'submitted' folder, create a new session sheet.
+* In the `Sessions/submitted` folder, create a new session sheet.
     * Fill in the required sections with expected data
     * In the `#AREAS` sub-section, enter some values from the `coverage.ini` file and enter a line that is *not* in the coverage.ini file
 * Save the session sheet
@@ -262,6 +262,8 @@ While using this framework, I have found the following additional applications t
     * you _may_ use MS Notepad or WordPad since they are already on your system
 * OS X - TextEdit is fine, TextMate is better (http://macromates.com/)
 
+**NOTE:** Be sure to associate the .SES files with your favourite text editor.
+
 **c) File & Folder comparison:**
 
 - This comes up all the time, especially when I am synchronizing files between different locations - e.g. local hard drive and shared network location.
@@ -276,3 +278,12 @@ While using this framework, I have found the following additional applications t
 * Windows - MS Excel (when I have it), LibreOffice (http://www.libreoffice.org/)
 * OS X - iWork Numbers
 * Linux - LibreOffice
+
+**e) Searching through past session sheets:**
+
+* There is a `search.bat` that launches the `search.rb` script. This script does some handy things - like create an output file made up of the session sheets that match your search criteria.
+* this script is mostly for Windows users as Mac and Linux users have `grep` that will work just as well, if not better.
+* Depending on what I am searching for, I may use one of the following:
+  * search.rb or grepWin (http://tools.tortoisesvn.net/grepWin.html) for searching through Test Notes
+  * custom Ruby scripts that sorts through the reports data files
+
