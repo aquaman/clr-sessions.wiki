@@ -3,7 +3,7 @@ This page lists the history of changes made to the CLR-SESSIONS framework.
 
 # Version 2.1
 
-### Changes
+### Changes:
 
 SCAN.RB
 
@@ -17,7 +17,7 @@ Major rewrite and restructuring of the framework. Most notable changes were:
 2. SBT_CONFIG.YML configuration file (NEW)
 3. available in GitHub
 
-### Changes
+### Changes:
 
 SBT_CONFIG.YML (NEW)
 
@@ -66,7 +66,7 @@ TODOMAKER_WIN_XLS.RB
 
 # Version 1.3
 
-### Changes
+### Changes:
 
 Private release to several clients.  Minor bug fixes to the tools.
 
@@ -74,7 +74,7 @@ Modified SCAN.RB so that it used command-line switches to enable/disable differe
 
 # Version 1.2
 
-### Changes
+### Changes:
 
 REPORT.RB
 
@@ -89,7 +89,7 @@ SCAN.RB
 
 # Version 1.1
 
-### Changes
+### Changes:
 
 SCAN.RB
 
@@ -107,7 +107,7 @@ Feature not publicly released at this time was the addition of an “LTTD_AREAS.
 
 This was the initial port from Perl to Ruby. The file/directory structure and functionality mirrored the original tool format closely. One important change is that the COVERAGE.INI file only needs to be in one place instead of multiple locations.
 
-### Changes
+### Changes:
 
 SCAN.RB
 
@@ -127,7 +127,7 @@ TODOMAKER.RB
 
 * Now directly reads from `C:\Sessions\todo.xls` via the Ruby 'win32ole' library rather than having the user convert the spreadsheet contents to `todos.txt` first. (As a result, this particular script is now tied to the Windows environment.)
 
-### Fixed Bugs
+### Fixed Bugs:
 
 REPORT.RB
 
