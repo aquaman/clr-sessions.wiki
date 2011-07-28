@@ -1,13 +1,15 @@
 This page lists the history of changes made to the CLR-SESSIONS framework.
 
 
-# 2.1
+# Version 2.1
+
+### Changes
 
 SCAN.RB
 
 * Added new #BUILD section to the session sheet template, by request (see Issue #6 in the GitHub Project Issues)
 
-# 2.0
+# Version 2.0
 
 Major rewrite and restructuring of the framework. Most notable changes were:
 
@@ -15,7 +17,7 @@ Major rewrite and restructuring of the framework. Most notable changes were:
 2. SBT_CONFIG.YML configuration file (NEW)
 3. available in GitHub
 
-### New features in this release
+### Changes
 
 SBT_CONFIG.YML (NEW)
 
@@ -62,15 +64,17 @@ TODOMAKER_WIN_XLS.RB
 
 ***
 
-# 1.3
+# Version 1.3
+
+### Changes
 
 Private release to several clients.  Minor bug fixes to the tools.
 
 Modified SCAN.RB so that it used command-line switches to enable/disable different parts of the session sheet template. While this worked okay, it was an incomplete implementation.
 
-# 1.2
+# Version 1.2
 
-Minor updates to a few tools.
+### Changes
 
 REPORT.RB
 
@@ -83,9 +87,9 @@ SCAN.RB
 * Removed the TBS addition check that allowed a sum of 99 or 100
 
 
-# 1.1
+# Version 1.1
 
-Minor updates to a few tools.
+### Changes
 
 SCAN.RB
 
@@ -99,11 +103,11 @@ TODOMAKER-ORIG.RB
 
 Feature not publicly released at this time was the addition of an “LTTD_AREAS.INI” file to the framework. This INI file listed the areas from the Low-Tech Testing Dashboard that we maintained on a whiteboard.  I added a new #LTTD_AREA subsection to the session sheet template and the SCAN tool checked that the values entered here matched those listed in the corresponding INI file. I created several other Ruby programs to generate reports based on these values. These scripts were not released either.
 
-# 1.0
+# Version 1.0
 
 This was the initial port from Perl to Ruby. The file/directory structure and functionality mirrored the original tool format closely. One important change is that the COVERAGE.INI file only needs to be in one place instead of multiple locations.
 
-### New features in this release
+### Changes
 
 SCAN.RB
 
@@ -123,7 +127,7 @@ TODOMAKER.RB
 
 * Now directly reads from `C:\Sessions\todo.xls` via the Ruby 'win32ole' library rather than having the user convert the spreadsheet contents to `todos.txt` first. (As a result, this particular script is now tied to the Windows environment.)
 
-### Bug fixes
+### Fixed Bugs
 
 REPORT.RB
 
