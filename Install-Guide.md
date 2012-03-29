@@ -36,6 +36,8 @@ To install Ruby, go to the [Download Ruby](http://www.ruby-lang.org/en/downloads
 
 1. The CLR-SESSIONS framework scripts have been tested with Ruby 1.8.6, 1.8.7 and 1.9.2.
 
+    * NOTE: This framework does NOT work with Ruby 1.9.3 at this time. It will. It just doesn't right now.
+
 2. If prompted during the Windows Installation, be sure to (i) include RUBY in the PATH, and (ii) associate it with .RB files
 
 3. Ruby Script editor - for working with .RB files.
