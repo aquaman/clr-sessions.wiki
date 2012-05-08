@@ -39,3 +39,10 @@ Happy Testing! Cheers!
 Paul
 
 (info (at) staqs (dot) com)
+
+***
+Page Navigation:
+
+* Go to the [[Install Guide]]...
+* View some [[Background]] information
+* View the [[History of Changes]]
