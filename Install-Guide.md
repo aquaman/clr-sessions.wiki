@@ -4,7 +4,7 @@ Go to the Project [[Home]] page for background information.
 
 Please be sure to read the license located in the "Sessions/doc" subfolder.
 
-If you have questions, please email: info [at] STAQS [dot] com
+If you have questions, please post them here on the Issues page.
 
 =====
 
@@ -13,6 +13,7 @@ To install CLR-SESSIONS, there are 3 things you need to do:
     1. Install Ruby
     2. Install the CLR-SESSIONS framework
     3. Configure the CLR-SESSIONS framework
+    4. Associate *.SES files on your computer as text files
 
 You may choose to install or configure additional Supporting Applications. I include some suggestions as an _optional_ Step 4 below.
 
@@ -20,7 +21,7 @@ You may choose to install or configure additional Supporting Applications. I inc
 
 * This framework works in MS Windows, OS X and Linux.
 * Some of the files may require additional supporting applications - e.g. to read XLS or PDF files. Please install the appropriate supporting apps for your operating system.
-* OS X: I haven't yet figured out how to execute Ruby or shell scripts from the Mac Finder or desktop. If someone knows how to do this, please let me know! Thanks.
+* OS X: I execute the Ruby & shell scripts in a terminal window. I haven't yet figured out how to execute Ruby or shell scripts from the Mac Finder or desktop. If someone knows how to do this, please let me know! Thanks.
 
 **FINAL NOTE:**
 
@@ -34,15 +35,12 @@ To install Ruby, go to the [Download Ruby](http://www.ruby-lang.org/en/downloads
 
 **TIPS:**
 
-1. The CLR-SESSIONS framework scripts have been tested with Ruby 1.8.6, 1.8.7 and 1.9.2.
-
-    * NOTE: This framework does NOT work with Ruby 1.9.3 at this time. It will. It just doesn't right now.
+1. The CLR-SESSIONS framework scripts have been tested with Ruby 2.6.3.
 
 2. If prompted during the Windows Installation, be sure to (i) include RUBY in the PATH, and (ii) associate it with .RB files
 
-3. Ruby Script editor - for working with .RB files.
+3. Ruby Program/Script editor - for working with .RB files.
 
-    * Ruby 1.8.6 in Windows includes SciTE, a simple script editor. SciTE is *not* included in the Windows installer for Ruby 1.8.7 and above.
     * Ruby scripts (or programs) are text files and technically any text editor should work. If you plan to modify the scripts, and if you don't already have a programming editor of some sort, you may wish to install a script editor to make working with these files easier.
     * See **Step 4 - Supporting applications** for some suggestions if you need it.
 
@@ -255,37 +253,35 @@ While using this framework, I have found the following additional applications t
 
 **a) Ruby script editor:**
 
-* Windows - I use SciTE (http://www.scintilla.org/SciTE.html)
-* OS X - TextEdit is fine, TextMate is better (http://macromates.com/)
+* Atom (https://atom.io)
+* RubyMine by JetBrains (https://www.jetbrains.com/ruby/)
 
 **b) Text editor:**
 
-* Windows - I like Notepad++ (http://notepad-plus-plus.org/) and UltraEdit
-    * you _may_ use MS Notepad or WordPad since they are already on your system
-* OS X - TextEdit is fine, TextMate is better (http://macromates.com/)
+* Windows - I like Notepad++ (https://notepad-plus-plus.org) and UltraEdit
+    * you _may_ use MS Notepad or WordPad since they are already on your system but be careful if you use WordPad to save the files as text files
+* OS X - TextEdit is fine; use your favourite editor
 
 **NOTE:** Be sure to associate the .SES files with your favourite text editor.
 
 **c) File & Folder comparison:**
 
-- This comes up all the time, especially when I am synchronizing files between different locations - e.g. local hard drive and shared network location.
-- I use these tools when I am testing too, so it is usually easy to justify the expense.
+- Keeping files and folders synchronized comes up all the time, especially when working across different locations.
+- I used these tools for testing and programming, so it is usually easy to justify the expense.
 - Some tools I have used in the past include:
 
-    * Windows - Beyond Compare (http://www.scootersoftware.com/), and Araxis Merge (http://www.araxis.com/)
-    * OS X - FileMerge (free, part of the Developer pack)
+    * Windows - Beyond Compare, Araxis Merge, etc.
+    * OS X - FileMerge (free, part of the Developer pack), Araxis Merge, etc.
 
 **d) Spreadsheet application:**
 
-* Windows - MS Excel (when I have it), LibreOffice (http://www.libreoffice.org/)
-* OS X - iWork Numbers
+* Windows - MS Excel, LibreOffice
+* OS X - Numbers
 * Linux - LibreOffice
 
 **e) Searching through past session sheets:**
 
 * There is a `search.bat` that launches the `search.rb` script. This script does some handy things - like create an output file made up of the session sheets that match your search criteria.
-* this script is mostly for Windows users as Mac and Linux users have `grep` that will work just as well, if not better.
-* Depending on what I am searching for, I may use one of the following:
-  * search.rb or grepWin (http://tools.tortoisesvn.net/grepWin.html) for searching through Test Notes
-  * custom Ruby scripts that sorts through the reports data files
+* This script is mostly for Windows users as Mac and Linux users have `grep` that will work just as well, if not better.
+* Depending on what I am searching for, I may even write custom Ruby scripts that sort through the reports data files
 
